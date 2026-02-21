@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-multipart
+pytesseract
+Pillow
+PyPDF2
+python-docx
